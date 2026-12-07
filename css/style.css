@@ -325,23 +325,55 @@ main:focus {
    ========================================================== */
 
 /* F1: You are here */
-
+.main-nav a[aria-current="page"] {
+  background-color: #CADCFC;
+  color: #1F3864;
+ }
 
 /* F2: Hover and focus */
-
+.main-nav a:hover, .sub-toggle:hover {
+  text-decoration: underline;
+  offset: 4px;
+}
+.a:focus-visible, button:focus-visible {
+  outline-color: #1F3864;
+  outline: 3px solid;
+  text-underline-offset: 2px;
+}
+.site-header {
+  outline-color: #FCDB8F;
+  offset: -3px;
+}
+.site-footer {
+  outline-color: #FCDB8F;
+}
 
 /* F3: Skip link */
-
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 12px;
+}
 
 /* ==========================================================
    PART 2: STICKY HEADER AND JUMP LINKS
    ========================================================== */
 
 /* J1: Sticky header */
-
+.site-header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+}
 
 /* J2: Jump links that don't hide under the header */
-
+[id] {
+  scroll-margin-top: 80px;
+}
 
 /* ==========================================================
    PART 3: NAVIGATION PATTERNS
